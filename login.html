@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Inspire Consultancy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Inspire Consultancy</a>
+      <nav>
+        <a href="index.html">Index</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container form-card">
+    <div class="brand-badge">
+      <img src="logo.svg" alt="Inspire Consultancy logo" class="brand-logo">
+    </div>
+    <h1>Login to your account</h1>
+    <p>Enter your registered email and password.</p>
+    <form id="login-form">
+      <label for="loginEmail">Email</label>
+      <input type="email" id="loginEmail" name="loginEmail" placeholder="Enter email" required>
+
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" name="loginPassword" placeholder="Enter password" required>
+
+      <button type="submit" class="button">Login</button>
+      <p class="small-text">Don't have an account? <a href="register.html">Register here</a></p>
+      <p id="login-message" class="message"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Inspire Consultancy</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

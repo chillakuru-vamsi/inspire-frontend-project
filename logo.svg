@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="14%" stop-color="#16a34a"/>
+      <stop offset="28%" stop-color="#eab308"/>
+      <stop offset="42%" stop-color="#f59e0b"/>
+      <stop offset="56%" stop-color="#ef4444"/>
+      <stop offset="70%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <text x="20" y="85" font-family="Arial, sans-serif" font-size="72" font-weight="900" fill="url(#grad1)" letter-spacing="8">INSPIRE</text>
+</svg>

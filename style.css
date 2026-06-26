@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #afc6f0;
+  color: #233142;
+}
+
+.container {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background: linear-gradient(135deg, #1f4f8b 0%, #3a78c4 100%);
+  color: rgb(228, 223, 223);
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 1.4rem;
+  color: rgb(10, 175, 79);
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+}
+
+nav a {
+  color: rgb(10, 175, 79);
+  text-decoration: none;
+  margin-left: 18px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: transparent;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  background: rgb(227, 169, 203);
+
+}
+
+section,
+main,
+div,
+form {
+  background: rgb(243, 206, 199);
+}
+
+.hero-card,
+.form-card,
+.page-card,
+.home-summary,
+.about-section,
+.contact-card,
+.info-card {
+  border-radius: 16px;
+  margin: 24px auto;
+  padding: 24px;
+  max-width: 760px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-card {
+  border: 1px solid #2d6cba;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+p,
+li {
+  line-height: 1.7;
+  margin: 0;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+.button-row,
+.home-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.button,
+button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #214d82;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.button-secondary {
+  background: #3a78c4;
+}
+
+.brand-badge {
+  width: 90px;
+  height: 90px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  background: rgb(222, 212, 251);
+  border: 1px solid #d3e0f0;
+}
+
+.brand-logo {
+  width: 72px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #cfd8e4;
+  border-radius: 10px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f82c1;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+.small-text {
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+
+.small-text a {
+  color: #214d82;
+}
+
+.message {
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+
+.message.error {
+  color: #c0392b;
+}
+
+.message.success {
+  color: #1a874f;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px 0;
+  color: #5d6f82;
+}
+
+.home-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px;
+  border-radius: 16px;
+  background: #214d82;
+  color: rgb(246, 10, 10);
+}
+
+.home-banner h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.home-banner .banner-pill {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.info-card {
+  color: rgb(233, 227, 227);
+}
+
+.info-card.color-1 {
+  background: #4f9dcb;
+}
+
+.info-card.color-2 {
+  background: #f58a64;
+}
+
+.info-card.color-3 {
+  background: #6fbf9b;
+}
+
+.info-card li,
+.contact-card li,
+.about-section li {
+  margin-bottom: 10px;
+}
+
+.home-summary {
+  border: 1px solid #d3e0f0;
+}
+
+.about-section {
+  border: 1px solid #f1c7b4;
+}
+
+.contact-card {
+  border: 1px solid #6c96c8;
+}
+
+@media (max-width: 640px) {
+  .header-inner,
+  .home-grid {
+    flex-direction: column;
+  }
+
+  nav a {
+    margin-left: 0;
+  }
+}
